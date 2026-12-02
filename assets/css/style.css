@@ -172,6 +172,12 @@ a {
   color: #fff;
 }
 
+.btn-outline-dark {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background: transparent;
+}
+
 /* Page header (non-home pages) */
 .page-header {
   background: var(--color-bg-alt);
@@ -240,6 +246,46 @@ a {
 .project-card .project-meta {
   margin-top: 0.75rem;
   font-size: 0.9rem;
+}
+
+.project-page-link {
+  font-weight: 600;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.project-page-link:hover {
+  text-decoration: underline;
+}
+
+.project-breadcrumb {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.project-breadcrumb a {
+  text-decoration: none;
+}
+
+.prose p {
+  color: var(--color-text);
+  max-width: 72ch;
+}
+
+.publication-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.pdf-frame {
+  width: 100%;
+  height: min(80vh, 900px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-bg-alt);
 }
 
 .card.placeholder {

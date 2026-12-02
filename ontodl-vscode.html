@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VS Code Extension for OntoDL+ - LE-LAB-UM</title>
+  <meta name="description" content="Language server and Visual Studio Code extension for OntoDL+: report, repository, and marketplace.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html" aria-label="LE-LAB-UM home">
+        <img src="assets/img/logo.png" alt="LE-LAB-UM logo">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="people.html">People</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="project-breadcrumb"><a href="projects.html">Projects</a></p>
+        <h1>A Language Server and VS Code Extension for OntoDL+</h1>
+        <p>
+          Henrique Guimarães Pereira, Carlos Diogo Fernandes Pina, João Machado Gonçalves,
+          Universidade do Minho
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container prose">
+        <h2>Summary</h2>
+        <p>
+          OntoDL+ is a small textual language for describing ontologies. Existing
+          compilers translate a finished file into OWL, Graphviz DOT, Alloy and
+          Prolog, but offer little help while the ontology is still being written.
+        </p>
+        <p>
+          This project delivers a <strong>language server</strong> and a
+          <strong>Visual Studio Code extension</strong>. A TypeScript package parses
+          OntoDL+ with an ANTLR grammar reconstructed from the defining thesis and
+          published examples, builds a symbol table, and powers diagnostics,
+          completion, hover, go to definition, references, rename, semantic
+          highlighting and an in-editor ontology graph.
+        </p>
+        <p>
+          The five official example files analyse without diagnostics in under one
+          millisecond each; 57 automated tests pass. The extension is open source and
+          published on the Visual Studio Marketplace as
+          <strong>le-lab-um.ontodlplus</strong>.
+        </p>
+
+        <div class="publication-actions">
+          <a class="btn btn-outline-dark" href="assets/publications/ontodl-vscode-report.pdf" download>
+            Download PDF
+          </a>
+          <a class="btn btn-outline-dark" href="https://github.com/le-lab-um/ontodl-vscode" target="_blank" rel="noopener noreferrer">
+            Source code
+          </a>
+          <a class="btn btn-outline-dark" href="https://marketplace.visualstudio.com/items?itemName=le-lab-um.ontodlplus" target="_blank" rel="noopener noreferrer">
+            Install extension
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Report (PDF)</h2>
+        <iframe
+          class="pdf-frame"
+          title="OntoDL+ VS Code extension report"
+          src="assets/publications/ontodl-vscode-report.pdf"
+        ></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><span id="year"></span> LE-LAB-UM - Language Engineering Lab · Universidade do Minho</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

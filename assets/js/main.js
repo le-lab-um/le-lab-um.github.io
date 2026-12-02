@@ -132,15 +132,25 @@ document.addEventListener("DOMContentLoaded", () => {
           const statusText = project.status || "In progress";
           const resultText = project.resultado || "TBD";
           const githubUrl = project.github || "#";
+          const pageUrl = project.page || "";
+          const pageLink = pageUrl
+            ? `<p class="project-meta"><a href="${pageUrl}" class="project-page-link">Project page &rarr;</a></p>`
+            : "";
 
           card.innerHTML = `
             <span class="tag">${resultText}</span>
             <h3>${project.titulo || "Project"}</h3>
             <p>${project.descricao || "No project description available yet."}</p>
             <p class="project-meta">Status: <strong>${statusText}</strong></p>
+            ${pageLink}
           `;
 
-          card.addEventListener("click", () => {
+          card.addEventListener("click", (event) => {
+            if (event.target.closest("a")) return;
+            if (pageUrl) {
+              window.location.href = pageUrl;
+              return;
+            }
             if (githubUrl && githubUrl !== "#") {
               window.open(githubUrl, "_blank", "noopener,noreferrer");
             }

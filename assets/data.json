@@ -81,11 +81,13 @@
     },
     {
       "id": "VSCODE",
-      "titulo": "VSCode Extension for OntoDL",
-      "descricao": "Develops a tooling environment for authoring and validating OntoDL models directly inside Visual Studio Code, making ontology work more accessible.",
-      "status": "In progress",
-      "resultado": "Article",
-      "github": "https://github.com/LE-Lab-UM/ontodl-vscode"
+      "titulo": "VS Code Extension for OntoDL+",
+      "descricao": "Language server and VS Code extension for OntoDL+ with diagnostics, navigation, and an ontology graph view.",
+      "status": "Published",
+      "resultado": "Report",
+      "github": "https://github.com/le-lab-um/ontodl-vscode",
+      "page": "ontodl-vscode.html",
+      "pdf": "assets/publications/ontodl-vscode-report.pdf"
     },
     {
       "id": "LLT",
